@@ -1,0 +1,25 @@
+---
+title: "Ｗelcome to Jessica's Website"
+---
+
+# About me
+
+Hi, I’m Jessica Lan.
+I’m a graduate student in Health Systems Management Engineering at USC, passionate about improving healthcare through data, design, and thoughtful process optimization.
+
+My background spans clinical data programming (SDTM/ADaM), healthcare operations improvement, and frontend development. I enjoy building tools that make complex workflows intuitive—whether it’s a surgery block time dashboard, a clinical data lineage app, or simple, elegant web experiences.
+
+I’m currently exploring opportunities in health data analytics, healthcare operations, and product/data engineering.
+Thanks for visiting—feel free to look around!
+
+![Picture Demo](images/My picture.jpeg)
+
+# Education
+University of Southern California
+M.S. Health Systems Management Engineering (2024–2026)
+
+National Taiwan University
+M.S. Epidemiology (2020-2022)
+
+Taipei Medical University
+B.S. Public Health

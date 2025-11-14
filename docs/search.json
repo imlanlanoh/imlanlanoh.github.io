@@ -1,0 +1,44 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "A data-driven analytics tool for understanding operating room utilization.\nI built an interactive dashboard using Python Dash to help LA General Medical Center analyze surgical operating room performance.\nThe dashboard processes multiple Excel inputs, calculates key operational metrics, and visualizes trends such as utilization rate, patient-in-room hours, and turnover efficiency.\nIt’s designed to reduce manual reporting and support data-informed decisions for hospital operations leadership.\nHighlights - Built with Dash, Plotly, and Bootstrap Components - Automated multi-file upload and data processing workflow - Turnover time cleaning and specialty-level utilization metrics - Specialty comparison view with filters and month-over-month trends - Deployed on Render with Redis caching for performance - Collaborated directly with LA General’s surgery leadership team"
+  },
+  {
+    "objectID": "projects.html#surgery-block-time-dashboard",
+    "href": "projects.html#surgery-block-time-dashboard",
+    "title": "Projects",
+    "section": "",
+    "text": "A data-driven analytics tool for understanding operating room utilization.\nI built an interactive dashboard using Python Dash to help LA General Medical Center analyze surgical operating room performance.\nThe dashboard processes multiple Excel inputs, calculates key operational metrics, and visualizes trends such as utilization rate, patient-in-room hours, and turnover efficiency.\nIt’s designed to reduce manual reporting and support data-informed decisions for hospital operations leadership.\nHighlights - Built with Dash, Plotly, and Bootstrap Components - Automated multi-file upload and data processing workflow - Turnover time cleaning and specialty-level utilization metrics - Specialty comparison view with filters and month-over-month trends - Deployed on Render with Redis caching for performance - Collaborated directly with LA General’s surgery leadership team"
+  },
+  {
+    "objectID": "projects.html#clinical-data-lineage-parser",
+    "href": "projects.html#clinical-data-lineage-parser",
+    "title": "Projects",
+    "section": "Clinical Data Lineage Parser",
+    "text": "Clinical Data Lineage Parser\nA backend tool that traces clinical data dependencies from raw → SDTM → ADaM → TFL.\nThis project automates lineage extraction across the full clinical data lifecycle.\nUsing ANTLR, Tree-sitter, and custom Python listeners, it parses SAS and R programs to detect dataset transformations, variable dependencies, merge logic, standard macro behavior, and TFL module input requirements.\nThe system outputs a unified JSON structure and generates interactive lineage graphs to support programming transparency and QA workflows.\nHighlights - Supports traditional SAS, STAMP metadata macros, and TAFFY/SLD R scripts - Extracts dataset-level and variable-level dependencies - Custom ANTLR grammar for SAS DATA steps, PROC SQL, and macro blocks - Tree-sitter–based extraction for R function calls and module definitions - Visualization via NetworkX + Dash Cytoscape - Generalizable backend for clinical programming and statistical teams"
+  },
+  {
+    "objectID": "projects.html#icu-patient-flow-dashboard",
+    "href": "projects.html#icu-patient-flow-dashboard",
+    "title": "Projects",
+    "section": "ICU Patient Flow Dashboard",
+    "text": "ICU Patient Flow Dashboard\nA dashboard to analyze ICU census, throughput, and patient flow patterns.\nThis project analyzes ICU patient movement for St. Mary Medical Center, covering census levels, length of stay, admissions, and discharge timing across five modules.\nThe dashboard helps clinicians identify bottlenecks, peak hours, and flow patterns that influence operational capacity and staffing decisions.\nThe analysis supports discussions around future planning and ICU throughput improvement initiatives.\nHighlights - Analyzed flow across 5 ICU modules (8 beds each) - Identified patient volume trends and high-congestion periods - Computed LOS, admission timing, and discharge distribution - Visualized hourly and daily census changes - Provided insight for capacity planning and throughput optimization"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Ｗelcome to Jessica’s Website",
+    "section": "",
+    "text": "About me\nHi, I’m Jessica Lan. I’m a graduate student in Health Systems Management Engineering at USC, passionate about improving healthcare through data, design, and thoughtful process optimization.\nMy background spans clinical data programming (SDTM/ADaM), healthcare operations improvement, and frontend development. I enjoy building tools that make complex workflows intuitive—whether it’s a surgery block time dashboard, a clinical data lineage app, or simple, elegant web experiences.\nI’m currently exploring opportunities in health data analytics, healthcare operations, and product/data engineering. Thanks for visiting—feel free to look around!\n\n\n\nPicture Demo\n\n\n\n\nEducation\nUniversity of Southern California M.S. Health Systems Management Engineering (2024–2026)\nNational Taiwan University M.S. Epidemiology (2020-2022)\nTaipei Medical University B.S. Public Health"
+  }
+]

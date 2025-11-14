@@ -1,0 +1,49 @@
+---
+title: "Projects"
+---
+
+## Surgery Block Time Dashboard
+*A data-driven analytics tool for understanding operating room utilization.*
+
+I built an interactive dashboard using **Python Dash** to help LA General Medical Center analyze surgical operating room performance.  
+The dashboard processes multiple Excel inputs, calculates key operational metrics, and visualizes trends such as utilization rate, patient-in-room hours, and turnover efficiency.  
+It’s designed to reduce manual reporting and support data-informed decisions for hospital operations leadership.
+
+**Highlights**
+- Built with **Dash, Plotly, and Bootstrap Components**
+- Automated multi-file upload and data processing workflow
+- Turnover time cleaning and specialty-level utilization metrics
+- Specialty comparison view with filters and month-over-month trends
+- Deployed on **Render** with **Redis caching** for performance
+- Collaborated directly with LA General’s surgery leadership team
+
+
+## Clinical Data Lineage Parser
+*A backend tool that traces clinical data dependencies from raw → SDTM → ADaM → TFL.*
+
+This project automates lineage extraction across the full clinical data lifecycle.  
+Using **ANTLR**, **Tree-sitter**, and custom Python listeners, it parses SAS and R programs to detect dataset transformations, variable dependencies, merge logic, standard macro behavior, and TFL module input requirements.  
+The system outputs a unified JSON structure and generates interactive lineage graphs to support programming transparency and QA workflows.
+
+**Highlights**
+- Supports **traditional SAS**, **STAMP metadata macros**, and **TAFFY/SLD R scripts**
+- Extracts dataset-level and variable-level dependencies
+- Custom **ANTLR grammar** for SAS DATA steps, PROC SQL, and macro blocks
+- Tree-sitter–based extraction for R function calls and module definitions
+- Visualization via **NetworkX + Dash Cytoscape**
+- Generalizable backend for clinical programming and statistical teams
+
+
+## ICU Patient Flow Dashboard
+*A dashboard to analyze ICU census, throughput, and patient flow patterns.*
+
+This project analyzes ICU patient movement for St. Mary Medical Center, covering census levels, length of stay, admissions, and discharge timing across five modules.  
+The dashboard helps clinicians identify bottlenecks, peak hours, and flow patterns that influence operational capacity and staffing decisions.  
+The analysis supports discussions around future planning and ICU throughput improvement initiatives.
+
+**Highlights**
+- Analyzed flow across 5 ICU modules (8 beds each)
+- Identified patient volume trends and high-congestion periods
+- Computed LOS, admission timing, and discharge distribution
+- Visualized hourly and daily census changes
+- Provided insight for capacity planning and throughput optimization
