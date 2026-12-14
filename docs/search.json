@@ -1,44 +1,184 @@
 [
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Jessica (Chih-Chan) Lan",
     "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "I turn messy healthcare data into tools people use: clinical review apps, real-world evidence programs, and dashboards for hospital operations.\nI’m a Statistical Analyst II at DeltaMed Solutions, where I write real-world evidence study programs in R and SAS and build R Shiny clinical review apps and LLM tools for clinical data. Before that I worked on clinical data lineage at Eli Lilly and on operations analytics projects with LA General Medical Center and St. Mary Medical Center.\nI’m open to healthcare data analyst, clinical data and RWE roles in Los Angeles and the West Coast."
+  },
+  {
+    "objectID": "index.html#featured-projects",
+    "href": "index.html#featured-projects",
+    "title": "Jessica (Chih-Chan) Lan",
+    "section": "Featured projects",
+    "text": "Featured projects\n\nOperating Room Block Time Dashboard: measures how much of each surgical specialty’s allocated OR time is used.\nClinical Data Lineage Tool: traces dependencies from raw data to SDTM, ADaM and TLF outputs (Eli Lilly internship).\nICU Patient Flow Analysis: quantifies ICU boarding delays and capacity patterns.\n\nAll projects →"
   },
   {
     "objectID": "projects.html",
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "A data-driven analytics tool for understanding operating room utilization.\nI built an interactive dashboard using Python Dash to help LA General Medical Center analyze surgical operating room performance.\nThe dashboard processes multiple Excel inputs, calculates key operational metrics, and visualizes trends such as utilization rate, patient-in-room hours, and turnover efficiency.\nIt’s designed to reduce manual reporting and support data-informed decisions for hospital operations leadership.\nHighlights - Built with Dash, Plotly, and Bootstrap Components - Automated multi-file upload and data processing workflow - Turnover time cleaning and specialty-level utilization metrics - Specialty comparison view with filters and month-over-month trends - Deployed on Render with Redis caching for performance - Collaborated directly with LA General’s surgery leadership team"
+    "text": "Each project page follows the same outline: the problem, the data, the method, the result, and the tools.\n\n\n\n\n\n\n\n\n\n\n\nClinical Data Lineage Tool\n\n\n\nClinical data\n\n\nCDISC\n\n\nPython\n\n\nAI\n\n\n\nTraces dataset and variable dependencies from raw data to SDTM, ADaM and TLF outputs across SAS and R code.\n\n\n\n\n\n\n\n\n\n\nICU Patient Flow Analysis\n\n\n\nHospital operations\n\n\nR\n\n\nTableau\n\n\n\nQuantifying ICU boarding delays and census patterns to support capacity and staffing decisions.\n\n\n\n\n\n\n\n\n\n\nOperating Room Block Time Dashboard\n\n\n\nHospital operations\n\n\nPython\n\n\nDash\n\n\n\nHow much of each surgical specialty’s allocated OR time is actually used, and where turnover eats into it.\n\n\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "projects.html#surgery-block-time-dashboard",
-    "href": "projects.html#surgery-block-time-dashboard",
-    "title": "Projects",
+    "objectID": "projects/or-block-time.html",
+    "href": "projects/or-block-time.html",
+    "title": "Operating Room Block Time Dashboard",
     "section": "",
-    "text": "A data-driven analytics tool for understanding operating room utilization.\nI built an interactive dashboard using Python Dash to help LA General Medical Center analyze surgical operating room performance.\nThe dashboard processes multiple Excel inputs, calculates key operational metrics, and visualizes trends such as utilization rate, patient-in-room hours, and turnover efficiency.\nIt’s designed to reduce manual reporting and support data-informed decisions for hospital operations leadership.\nHighlights - Built with Dash, Plotly, and Bootstrap Components - Automated multi-file upload and data processing workflow - Turnover time cleaning and specialty-level utilization metrics - Specialty comparison view with filters and month-over-month trends - Deployed on Render with Redis caching for performance - Collaborated directly with LA General’s surgery leadership team"
+    "text": "USC capstone with the Department of Surgery, LA General Medical Center · Sep to Dec 2024 · team of 4, project manager"
   },
   {
-    "objectID": "projects.html#clinical-data-lineage-parser",
-    "href": "projects.html#clinical-data-lineage-parser",
-    "title": "Projects",
-    "section": "Clinical Data Lineage Parser",
-    "text": "Clinical Data Lineage Parser\nA backend tool that traces clinical data dependencies from raw → SDTM → ADaM → TFL.\nThis project automates lineage extraction across the full clinical data lifecycle.\nUsing ANTLR, Tree-sitter, and custom Python listeners, it parses SAS and R programs to detect dataset transformations, variable dependencies, merge logic, standard macro behavior, and TFL module input requirements.\nThe system outputs a unified JSON structure and generates interactive lineage graphs to support programming transparency and QA workflows.\nHighlights - Supports traditional SAS, STAMP metadata macros, and TAFFY/SLD R scripts - Extracts dataset-level and variable-level dependencies - Custom ANTLR grammar for SAS DATA steps, PROC SQL, and macro blocks - Tree-sitter–based extraction for R function calls and module definitions - Visualization via NetworkX + Dash Cytoscape - Generalizable backend for clinical programming and statistical teams"
+    "objectID": "projects/or-block-time.html#problem",
+    "href": "projects/or-block-time.html#problem",
+    "title": "Operating Room Block Time Dashboard",
+    "section": "Problem",
+    "text": "Problem\nSurgical services are each given blocks of operating room time. Leadership reviewed block-time utilization monthly from several Excel exports, and preparing that report took about 16 hours of manual work each month."
   },
   {
-    "objectID": "projects.html#icu-patient-flow-dashboard",
-    "href": "projects.html#icu-patient-flow-dashboard",
-    "title": "Projects",
-    "section": "ICU Patient Flow Dashboard",
-    "text": "ICU Patient Flow Dashboard\nA dashboard to analyze ICU census, throughput, and patient flow patterns.\nThis project analyzes ICU patient movement for St. Mary Medical Center, covering census levels, length of stay, admissions, and discharge timing across five modules.\nThe dashboard helps clinicians identify bottlenecks, peak hours, and flow patterns that influence operational capacity and staffing decisions.\nThe analysis supports discussions around future planning and ICU throughput improvement initiatives.\nHighlights - Analyzed flow across 5 ICU modules (8 beds each) - Identified patient volume trends and high-congestion periods - Computed LOS, admission timing, and discharge distribution - Visualized hourly and daily census changes - Provided insight for capacity planning and throughput optimization"
+    "objectID": "projects/or-block-time.html#data",
+    "href": "projects/or-block-time.html#data",
+    "title": "Operating Room Block Time Dashboard",
+    "section": "Data",
+    "text": "Data\nThree monthly inputs: elective case records from the scheduling/EHR system (in-room times, turnover minutes, surgeon, procedure), a surgeon roster (department and division), and allocated block hours by service and weekday.\n\n\n\n\n\n\nNote\n\n\n\nThe public demo and the code repository use synthetic data only: surgeon names are placeholders and times are randomly generated. No hospital data is published."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Ｗelcome to Jessica’s Website",
+    "objectID": "projects/or-block-time.html#method",
+    "href": "projects/or-block-time.html#method",
+    "title": "Operating Room Block Time Dashboard",
+    "section": "Method",
+    "text": "Method\n\nMap every case to a specialty from the surgeon roster, falling back to a specialty dictionary; split robotic and lithotripsy cases into their own services.\nUsed time = patient-in-room hours + turnover hours (turnovers of 100+ minutes treated as outliers).\nUtilization = used hours ÷ allocated block hours, by specialty, month and weekday.\nAutomated the monthly processing with Excel VBA, then built a Python Dash app for upload, cleaning and interactive views (overview, specialty comparison, month-over-month trends)."
+  },
+  {
+    "objectID": "projects/or-block-time.html#result",
+    "href": "projects/or-block-time.html#result",
+    "title": "Operating Room Block Time Dashboard",
+    "section": "Result",
+    "text": "Result\n\nMonthly reporting time cut from 16 hours to 1 hour (about 0.1 FTE for the Associate Chief of Surgery and assistant).\nSurfaced block-time usage patterns across specialties to inform resource allocation.\nRan the team with weekly sprints and progress reviews with clinical stakeholders; delivered within the 4-month timeline."
+  },
+  {
+    "objectID": "projects/or-block-time.html#tools",
+    "href": "projects/or-block-time.html#tools",
+    "title": "Operating Room Block Time Dashboard",
+    "section": "Tools",
+    "text": "Tools\nPython (pandas, Dash, Plotly, Dash Bootstrap Components, AG Grid), Excel VBA, Redis caching, Render.\nLive demo (synthetic data)"
+  },
+  {
+    "objectID": "projects/icu-patient-flow.html",
+    "href": "projects/icu-patient-flow.html",
+    "title": "ICU Patient Flow Analysis",
     "section": "",
-    "text": "About me\nHi, I’m Jessica Lan. I’m a graduate student in Health Systems Management Engineering at USC, passionate about improving healthcare through data, design, and thoughtful process optimization.\nMy background spans clinical data programming (SDTM/ADaM), healthcare operations improvement, and frontend development. I enjoy building tools that make complex workflows intuitive—whether it’s a surgery block time dashboard, a clinical data lineage app, or simple, elegant web experiences.\nI’m currently exploring opportunities in health data analytics, healthcare operations, and product/data engineering. Thanks for visiting—feel free to look around!\n\n\n\nPicture Demo\n\n\n\n\nEducation\nUniversity of Southern California M.S. Health Systems Management Engineering (2024–2026)\nNational Taiwan University M.S. Epidemiology (2020-2022)\nTaipei Medical University B.S. Public Health"
+    "text": "USC project with St. Mary Medical Center, Long Beach · Jan to May 2025"
+  },
+  {
+    "objectID": "projects/icu-patient-flow.html#problem",
+    "href": "projects/icu-patient-flow.html#problem",
+    "title": "ICU Patient Flow Analysis",
+    "section": "Problem",
+    "text": "Problem\nThe ICU team needed to quantify how long patients waited (boarded) for an ICU bed, and when and where flow bottlenecks occurred."
+  },
+  {
+    "objectID": "projects/icu-patient-flow.html#data",
+    "href": "projects/icu-patient-flow.html#data",
+    "title": "ICU Patient Flow Analysis",
+    "section": "Data",
+    "text": "Data\nSeven months of ICU transfer data across 5 ICU modules (8 beds each), plus interviews with clinicians on how transfers work in practice."
+  },
+  {
+    "objectID": "projects/icu-patient-flow.html#method",
+    "href": "projects/icu-patient-flow.html#method",
+    "title": "ICU Patient Flow Analysis",
+    "section": "Method",
+    "text": "Method\n\nComputed boarding delay, length of stay, and admission and discharge timing; set benchmarks for throughput.\nProfiled hourly and daily census to find peak congestion periods.\nBuilt a Tableau dashboard with KPIs, drill-down filters and automated refreshes."
+  },
+  {
+    "objectID": "projects/icu-patient-flow.html#result",
+    "href": "projects/icu-patient-flow.html#result",
+    "title": "ICU Patient Flow Analysis",
+    "section": "Result",
+    "text": "Result\n\nSaved about 2 weeks of manual reporting and gave teams a shared view for capacity reviews.\nDelivered a summary report with recommendations to hospital leadership on staffing alignment and throughput."
+  },
+  {
+    "objectID": "projects/icu-patient-flow.html#tools",
+    "href": "projects/icu-patient-flow.html#tools",
+    "title": "ICU Patient Flow Analysis",
+    "section": "Tools",
+    "text": "Tools\nR, Excel, Tableau."
+  },
+  {
+    "objectID": "projects/clinical-data-lineage.html",
+    "href": "projects/clinical-data-lineage.html",
+    "title": "Clinical Data Lineage Tool",
+    "section": "",
+    "text": "Clinical Data Intern, Eli Lilly and Company · May to Aug 2025"
+  },
+  {
+    "objectID": "projects/clinical-data-lineage.html#problem",
+    "href": "projects/clinical-data-lineage.html#problem",
+    "title": "Clinical Data Lineage Tool",
+    "section": "Problem",
+    "text": "Problem\nStatistical leads checked by hand which datasets and variables feed each output, reading study specifications against SAS macros, SAS programs and R scripts. That QC work was slow and easy to get wrong."
+  },
+  {
+    "objectID": "projects/clinical-data-lineage.html#data",
+    "href": "projects/clinical-data-lineage.html#data",
+    "title": "Clinical Data Lineage Tool",
+    "section": "Data",
+    "text": "Data\nStudy specifications and the programming code for a study’s data flow: SAS DATA steps, PROC SQL, standard SAS macros, and R scripts, from raw data through SDTM and ADaM to tables, figures and listings (TLFs)."
+  },
+  {
+    "objectID": "projects/clinical-data-lineage.html#method",
+    "href": "projects/clinical-data-lineage.html#method",
+    "title": "Clinical Data Lineage Tool",
+    "section": "Method",
+    "text": "Method\n\nStatic code parsing: a custom ANTLR grammar for SAS DATA steps, PROC SQL and macro blocks, and Tree-sitter for R function calls and module definitions.\nAI-assisted inference to resolve dependencies that static parsing alone could not.\nA unified JSON lineage model, reviewed through interactive graphs of upstream and downstream links (NetworkX, Dash Cytoscape)."
+  },
+  {
+    "objectID": "projects/clinical-data-lineage.html#result",
+    "href": "projects/clinical-data-lineage.html#result",
+    "title": "Clinical Data Lineage Tool",
+    "section": "Result",
+    "text": "Result\n\nValidated 300+ variable and 50+ dataset dependencies across SAS macros, SAS code and R scripts.\nEstimated to save ~0.3 FTE per statistical lead per year of manual QC.\nPresented at MWSUG 2025: “AE-013: The Dependency Whisperer: AI That Sees What You Might Miss”."
+  },
+  {
+    "objectID": "projects/clinical-data-lineage.html#tools",
+    "href": "projects/clinical-data-lineage.html#tools",
+    "title": "Clinical Data Lineage Tool",
+    "section": "Tools",
+    "text": "Tools\nPython (Dash, Dash Cytoscape, NetworkX), ANTLR, Tree-sitter, SAS, R, CDISC SDTM/ADaM.\nCode is proprietary to the company and is not published."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "Statistical Analyst II, DeltaMed Solutions · Jun 2026 to present Real-world evidence study programming in R and SAS (oncology); R Shiny clinical review apps; LLM tooling for clinical data; deployment platform for clinical apps.\nClinical Data Intern, Eli Lilly and Company · May to Aug 2025 Automated data lineage tracing between study specifications and SAS/R code.\nOperations analytics projects (USC), St. Mary Medical Center and LA General Medical Center · Sep 2024 to May 2025\nStatistical Analyst, Brightech International; Everest Clinical Research (Taipei) · Nov 2022 to Jan 2024 Statistical programming for 12 Phase II-III trials; SDTM/ADaM datasets and TLFs in SAS and R; Spotfire safety and recruitment dashboards."
+  },
+  {
+    "objectID": "about.html#experience",
+    "href": "about.html#experience",
+    "title": "About",
+    "section": "",
+    "text": "Statistical Analyst II, DeltaMed Solutions · Jun 2026 to present Real-world evidence study programming in R and SAS (oncology); R Shiny clinical review apps; LLM tooling for clinical data; deployment platform for clinical apps.\nClinical Data Intern, Eli Lilly and Company · May to Aug 2025 Automated data lineage tracing between study specifications and SAS/R code.\nOperations analytics projects (USC), St. Mary Medical Center and LA General Medical Center · Sep 2024 to May 2025\nStatistical Analyst, Brightech International; Everest Clinical Research (Taipei) · Nov 2022 to Jan 2024 Statistical programming for 12 Phase II-III trials; SDTM/ADaM datasets and TLFs in SAS and R; Spotfire safety and recruitment dashboards."
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "About",
+    "section": "Education",
+    "text": "Education\n\nUniversity of Southern California, M.S. Health Systems Management Engineering, 2024 to 2026\nNational Taiwan University, M.S. Epidemiology and Preventive Medicine, 2020 to 2022\nTaipei Medical University, B.S. Public Health, 2015 to 2019"
+  },
+  {
+    "objectID": "about.html#presentations",
+    "href": "about.html#presentations",
+    "title": "About",
+    "section": "Presentations",
+    "text": "Presentations\n\nMWSUG 2025: “The Dependency Whisperer: AI That Sees What You Might Miss”"
+  },
+  {
+    "objectID": "about.html#tools",
+    "href": "about.html#tools",
+    "title": "About",
+    "section": "Tools",
+    "text": "Tools\nR (Shiny, testthat, ggplot2), SAS (Base and Advanced certified), SQL / BigQuery / DuckDB, Python (pandas, Plotly Dash, NetworkX), Excel VBA, Tableau, Power BI, Spotfire, Docker, GitHub Actions, CDISC (SDTM, ADaM)."
   }
 ]

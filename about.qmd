@@ -2,8 +2,29 @@
 title: "About"
 ---
 
-About this site
+## Experience
 
-```{r}
-1 + 1
-```
+**Statistical Analyst II**, DeltaMed Solutions · Jun 2026 to present
+Real-world evidence study programming in R and SAS (oncology); R Shiny clinical review apps; LLM tooling for clinical data; deployment platform for clinical apps.
+
+**Clinical Data Intern**, Eli Lilly and Company · May to Aug 2025
+Automated data lineage tracing between study specifications and SAS/R code.
+
+**Operations analytics projects** (USC), St. Mary Medical Center and LA General Medical Center · Sep 2024 to May 2025
+
+**Statistical Analyst**, Brightech International; Everest Clinical Research (Taipei) · Nov 2022 to Jan 2024
+Statistical programming for 12 Phase II-III trials; SDTM/ADaM datasets and TLFs in SAS and R; Spotfire safety and recruitment dashboards.
+
+## Education
+
+- **University of Southern California**, M.S. Health Systems Management Engineering, 2024 to 2026
+- **National Taiwan University**, M.S. Epidemiology and Preventive Medicine, 2020 to 2022
+- **Taipei Medical University**, B.S. Public Health, 2015 to 2019
+
+## Presentations
+
+- MWSUG 2025: "The Dependency Whisperer: AI That Sees What You Might Miss"
+
+## Tools
+
+R (Shiny, testthat, ggplot2), SAS (Base and Advanced certified), SQL / BigQuery / DuckDB, Python (pandas, Plotly Dash, NetworkX), Excel VBA, Tableau, Power BI, Spotfire, Docker, GitHub Actions, CDISC (SDTM, ADaM).

@@ -1,25 +1,30 @@
 ---
-title: "Ｗelcome to Jessica's Website"
+title: "Jessica (Chih-Chan) Lan"
+subtitle: "Healthcare data analyst · clinical data · real-world evidence · hospital operations"
+image: images/profile.jpg
+about:
+  template: trestles
+  image-width: 14em
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/imlanlanoh
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/cclan/
+toc: false
 ---
 
-# About me
+I turn messy healthcare data into tools people use: clinical review apps, real-world evidence programs, and dashboards for hospital operations.
 
-Hi, I’m Jessica Lan.
-I’m a graduate student in Health Systems Management Engineering at USC, passionate about improving healthcare through data, design, and thoughtful process optimization.
+I'm a **Statistical Analyst II at DeltaMed Solutions**, where I write real-world evidence study programs in R and SAS and build R Shiny clinical review apps and LLM tools for clinical data. Before that I worked on clinical data lineage at **Eli Lilly** and on operations analytics projects with **LA General Medical Center** and **St. Mary Medical Center**.
 
-My background spans clinical data programming (SDTM/ADaM), healthcare operations improvement, and frontend development. I enjoy building tools that make complex workflows intuitive—whether it’s a surgery block time dashboard, a clinical data lineage app, or simple, elegant web experiences.
+I'm open to healthcare data analyst, clinical data and RWE roles in Los Angeles and the West Coast.
 
-I’m currently exploring opportunities in health data analytics, healthcare operations, and product/data engineering.
-Thanks for visiting—feel free to look around!
+## Featured projects
 
-![Picture Demo](images/My picture.jpeg)
+- [**Operating Room Block Time Dashboard**](projects/or-block-time.qmd): measures how much of each surgical specialty's allocated OR time is used.
+- [**Clinical Data Lineage Tool**](projects/clinical-data-lineage.qmd): traces dependencies from raw data to SDTM, ADaM and TLF outputs (Eli Lilly internship).
+- [**ICU Patient Flow Analysis**](projects/icu-patient-flow.qmd): quantifies ICU boarding delays and capacity patterns.
 
-# Education
-University of Southern California
-M.S. Health Systems Management Engineering (2024–2026)
-
-National Taiwan University
-M.S. Epidemiology (2020-2022)
-
-Taipei Medical University
-B.S. Public Health
+[All projects →](projects.qmd)
