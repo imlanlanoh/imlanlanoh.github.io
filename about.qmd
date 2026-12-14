@@ -23,7 +23,7 @@ Statistical programming for 12 Phase II-III trials; SDTM/ADaM datasets and TLFs 
 
 ## Talks about my work
 
-- "The Dependency Whisperer: AI That Sees What You Might Miss", presented by Lilly colleagues at MWSUG 2025 and R/Pharma 2025 ([recording](https://youtu.be/wCmDt0FLTR8))
+- "The Dependency Whisperer: AI That Sees What You Might Miss", presented by Lilly colleagues at MWSUG 2025 and R/Pharma 2025, featuring my lineage tool; credited on the slides ([recording](https://youtu.be/wCmDt0FLTR8))
 
 ## Tools
 

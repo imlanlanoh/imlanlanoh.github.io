@@ -28,7 +28,7 @@ Study specifications and the programming code for a study's data flow: SAS DATA 
 
 ## Talk
 
-My Lilly colleagues presented this work as *"The Dependency Whisperer: AI That Sees What You Might Miss"* at [MWSUG 2025 (paper AE-013)](https://mwsug.org/2025/papers#AE-013) and [R/Pharma 2025](https://rpharma-2025.sessionize.com/session/959117).
+Lilly colleagues presented this tool (I am credited on the slides) in *"The Dependency Whisperer: AI That Sees What You Might Miss"* at [MWSUG 2025 (paper AE-013)](https://mwsug.org/2025/papers#AE-013) and [R/Pharma 2025](https://rpharma-2025.sessionize.com/session/959117).
 
 {{< video https://www.youtube.com/watch?v=wCmDt0FLTR8 >}}
 
