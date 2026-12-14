@@ -21,9 +21,9 @@ Statistical programming for 12 Phase II-III trials; SDTM/ADaM datasets and TLFs 
 - **National Taiwan University**, M.S. Epidemiology and Preventive Medicine, 2020 to 2022
 - **Taipei Medical University**, B.S. Public Health, 2015 to 2019
 
-## Presentations
+## Talks about my work
 
-- MWSUG 2025: "The Dependency Whisperer: AI That Sees What You Might Miss"
+- "The Dependency Whisperer: AI That Sees What You Might Miss", presented by Lilly colleagues at MWSUG 2025 and R/Pharma 2025 ([recording](https://youtu.be/wCmDt0FLTR8))
 
 ## Tools
 

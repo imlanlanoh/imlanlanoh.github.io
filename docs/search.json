@@ -137,7 +137,14 @@
     "href": "projects/clinical-data-lineage.html#result",
     "title": "Clinical Data Lineage Tool",
     "section": "Result",
-    "text": "Result\n\nValidated 300+ variable and 50+ dataset dependencies across SAS macros, SAS code and R scripts.\nEstimated to save ~0.3 FTE per statistical lead per year of manual QC.\nPresented at MWSUG 2025: “AE-013: The Dependency Whisperer: AI That Sees What You Might Miss”."
+    "text": "Result\n\nValidated 300+ variable and 50+ dataset dependencies across SAS macros, SAS code and R scripts.\nEstimated to save ~0.3 FTE per statistical lead per year of manual QC."
+  },
+  {
+    "objectID": "projects/clinical-data-lineage.html#talk",
+    "href": "projects/clinical-data-lineage.html#talk",
+    "title": "Clinical Data Lineage Tool",
+    "section": "Talk",
+    "text": "Talk\nMy Lilly colleagues presented this work as “The Dependency Whisperer: AI That Sees What You Might Miss” at MWSUG 2025 (paper AE-013) and R/Pharma 2025."
   },
   {
     "objectID": "projects/clinical-data-lineage.html#tools",
@@ -168,11 +175,11 @@
     "text": "Education\n\nUniversity of Southern California, M.S. Health Systems Management Engineering, 2024 to 2026\nNational Taiwan University, M.S. Epidemiology and Preventive Medicine, 2020 to 2022\nTaipei Medical University, B.S. Public Health, 2015 to 2019"
   },
   {
-    "objectID": "about.html#presentations",
-    "href": "about.html#presentations",
+    "objectID": "about.html#talks-about-my-work",
+    "href": "about.html#talks-about-my-work",
     "title": "About",
-    "section": "Presentations",
-    "text": "Presentations\n\nMWSUG 2025: “The Dependency Whisperer: AI That Sees What You Might Miss”"
+    "section": "Talks about my work",
+    "text": "Talks about my work\n\n“The Dependency Whisperer: AI That Sees What You Might Miss”, presented by Lilly colleagues at MWSUG 2025 and R/Pharma 2025 (recording)"
   },
   {
     "objectID": "about.html#tools",

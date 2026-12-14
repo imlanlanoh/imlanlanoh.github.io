@@ -25,11 +25,12 @@ Study specifications and the programming code for a study's data flow: SAS DATA 
 
 - Validated **300+ variable and 50+ dataset dependencies** across SAS macros, SAS code and R scripts.
 - Estimated to save **~0.3 FTE per statistical lead per year** of manual QC.
-- Presented at MWSUG 2025: *"AE-013: The Dependency Whisperer: AI That Sees What You Might Miss"*.
 
-<!-- TODO: add the YouTube link to the presentation recording once Jessica provides it:
-{{< video https://www.youtube.com/watch?v=VIDEO_ID >}}
--->
+## Talk
+
+My Lilly colleagues presented this work as *"The Dependency Whisperer: AI That Sees What You Might Miss"* at [MWSUG 2025 (paper AE-013)](https://mwsug.org/2025/papers#AE-013) and [R/Pharma 2025](https://rpharma-2025.sessionize.com/session/959117).
+
+{{< video https://www.youtube.com/watch?v=wCmDt0FLTR8 >}}
 
 ## Tools
 
