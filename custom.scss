@@ -1,0 +1,70 @@
+/*-- scss:defaults --*/
+$primary: #3d8b74;
+$secondary: #78c2ad;
+$navbar-bg: #3d8b74;
+$navbar-fg: #ffffff;
+$link-color: #2f7a63;
+$headings-color: #1f4d40;
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+$headings-font-family: "Montserrat", "Inter", system-ui, sans-serif;
+$headings-font-weight: 700;
+$footer-bg: #1f4d40;
+
+/*-- scss:rules --*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap');
+
+body { color: #2b3a36; }
+.navbar-brand .navbar-title { font-family: "Montserrat", sans-serif; font-weight: 700; letter-spacing: .02em; }
+
+/* full-bleed bands */
+.band { padding: 3.5rem 1.5rem; }
+.band > .band-inner { max-width: 1100px; margin: 0 auto; }
+.band-mint { background: #f0f8f5; }
+.band-dark { background: linear-gradient(135deg, #2f7a63 0%, #3d8b74 50%, #5fb398 100%); color: #fff; }
+.band-dark h2, .band-dark p { color: #fff; }
+
+/* hero */
+.hero { background: linear-gradient(135deg, #e6f5ef 0%, #f6fbf9 55%, #ffffff 100%); padding: 4.5rem 1.5rem 4rem; margin-top: -2.2rem; }
+.hero-inner { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; gap: 3.5rem; flex-wrap: wrap-reverse; justify-content: center; }
+.hero-text { flex: 1 1 480px; }
+.hero-eyebrow { text-transform: uppercase; letter-spacing: .14em; font-weight: 600; font-size: .85rem; color: #3d8b74; margin-bottom: .6rem; }
+.hero h1.hero-name { font-size: 3rem; line-height: 1.1; margin: 0 0 1rem; border: none; color: #1f4d40; }
+.hero-lead { font-size: 1.2rem; line-height: 1.6; color: #3c4d48; max-width: 36rem; }
+.hero-buttons { margin-top: 1.6rem; display: flex; gap: .8rem; flex-wrap: wrap; }
+.hero-buttons .btn { border-radius: 999px; padding: .6rem 1.4rem; font-weight: 600; }
+.hero-links { margin-top: 1.1rem; font-size: 1.4rem; }
+.hero-links a { color: #3d8b74; margin-right: .9rem; }
+.hero-photo img { width: 260px; height: 260px; border-radius: 50%; object-fit: cover; border: 8px solid #fff; box-shadow: 0 12px 40px rgba(31,77,64,.18); }
+
+/* stat cards */
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.2rem; }
+.stat { background: #fff; border-radius: 16px; padding: 1.4rem 1.4rem 1.2rem; box-shadow: 0 4px 18px rgba(31,77,64,.08); border-top: 5px solid #78c2ad; }
+.stat-num { font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 2.3rem; color: #2f7a63; line-height: 1.1; }
+.stat-label { font-weight: 600; margin-top: .3rem; color: #1f4d40; }
+.stat-sub { font-size: .9rem; color: #5b6b66; margin-top: .25rem; }
+
+.section-title { font-size: 1.8rem; margin-bottom: .4rem; border: none !important; }
+.section-sub { color: #5b6b66; margin-bottom: 1.8rem; }
+
+/* listing cards */
+.quarto-grid-item { border-radius: 16px !important; overflow: hidden; border: none !important; box-shadow: 0 4px 18px rgba(31,77,64,.08); transition: transform .15s ease, box-shadow .15s ease; }
+.quarto-grid-item:hover { transform: translateY(-4px); box-shadow: 0 10px 28px rgba(31,77,64,.16); }
+.quarto-grid-item .listing-description { font-size: .95rem; }
+.quarto-grid-item .card-title { font-family: "Montserrat", sans-serif; font-weight: 700; color: #1f4d40; }
+
+/* headings in content */
+#quarto-content h2 { border-bottom: 3px solid #e3f2ec; padding-bottom: .3rem; }
+
+/* timeline (About) */
+.timeline { position: relative; padding-left: 2rem; border-left: 3px solid #cfe8df; margin-left: .5rem; }
+.timeline h3 { position: relative; font-size: 1.2rem; margin-top: 2rem; }
+.timeline h3:first-child { margin-top: .5rem; }
+.timeline h3::before { content: ""; position: absolute; left: calc(-2rem - 10px); top: .35rem; width: 17px; height: 17px; border-radius: 50%; background: #fff; border: 4px solid #3d8b74; }
+
+.btn { border-radius: 999px; }
+.nav-footer { color: #fff; }
+
+.quarto-grid-item .card-img-top, .quarto-grid-item .listing-item-img-placeholder { object-fit: contain !important; background: #eef8f4; }
+body:has(.hero) #quarto-content main { padding-bottom: 0; margin-bottom: 0; }
+body:has(.hero) .nav-footer { margin-top: 0; }
+.band-dark + * { margin-bottom: 0; }

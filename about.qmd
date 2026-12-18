@@ -6,6 +6,8 @@ title: "About"
 
 ## Experience
 
+::: {.timeline}
+
 ### Statistical Analyst II, DeltaMed Solutions
 *Remote (Los Angeles) · Jun 2026 to present*
 
@@ -33,6 +35,8 @@ title: "About"
 
 - Statistical programming and analyses for 12 Phase II-III clinical trials supporting regulatory submissions for 2 major pharmaceutical clients.
 - Developed and validated 50+ SDTM and ADaM datasets and TLFs in SAS and R; built 10+ Spotfire dashboards for safety and recruitment monitoring.
+
+:::
 
 ## Education
 

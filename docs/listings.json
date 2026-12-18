@@ -1,5 +1,13 @@
 [
   {
+    "listing": "/index.html",
+    "items": [
+      "/projects/deltamed-clinical-apps.html",
+      "/projects/or-block-time.html",
+      "/projects/clinical-data-lineage.html"
+    ]
+  },
+  {
     "listing": "/projects.html",
     "items": [
       "/projects/deltamed-clinical-apps.html",

@@ -9,5 +9,4 @@
 </g>
 <line x1="120" y1="230" x2="800" y2="230" stroke="#e0544b" stroke-width="4" stroke-dasharray="14 10"/>
 <text x="800" y="215" fill="#e0544b" font-size="22" text-anchor="end" font-weight="700">capacity</text>
-<text x="450" y="520" fill="#3d8b74" font-size="34" text-anchor="middle" font-weight="700">ICU census and boarding delays</text>
 </g></svg>

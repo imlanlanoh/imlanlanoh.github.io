@@ -1,48 +1,96 @@
 ---
-title: "Jessica (Chih-Chan) Lan"
-subtitle: "Healthcare data analyst · real-world evidence · clinical data · hospital operations"
-image: images/profile.jpg
-about:
-  template: trestles
-  image-width: 14em
-  image-shape: round
-  links:
-    - icon: file-earmark-pdf
-      text: Resume (PDF)
-      href: files/Jessica_Lan_Resume.pdf
-    - icon: envelope
-      text: Email
-      href: mailto:chihchan.lan@gmail.com
-    - icon: linkedin
-      text: LinkedIn
-      href: https://www.linkedin.com/in/cclan/
-    - icon: github
-      text: GitHub
-      href: https://github.com/imlanlanoh
+pagetitle: "Jessica (Chih-Chan) Lan · Healthcare data analyst"
+description: "Healthcare data analyst: real-world evidence, clinical data and hospital operations analytics."
+page-layout: full
 toc: false
 open-graph:
   image: images/og-card.png
 twitter-card:
   image: images/og-card.png
+listing:
+  id: featured
+  contents:
+    - projects/deltamed-clinical-apps.qmd
+    - projects/or-block-time.qmd
+    - projects/clinical-data-lineage.qmd
+  type: grid
+  sort: false
+  grid-columns: 3
+  fields: [image, title, description]
 ---
 
-I turn messy healthcare data into evidence and tools people use: real-world evidence study programs, clinical data review apps, and dashboards for hospital operations.
+::: {.column-screen .hero}
+::: {.hero-inner}
+::: {.hero-text}
+[Healthcare data analyst]{.hero-eyebrow}
 
-I'm a **Statistical Analyst II at DeltaMed Solutions**. I write RWE study programs in R and SAS for a global pharma sponsor (oncology), and I build R Shiny clinical review apps and LLM tools for clinical data. Before that I did statistical programming for Phase II-III trials, worked on clinical data lineage at **Eli Lilly**, and ran operations analytics projects with **LA General Medical Center** and **St. Mary Medical Center**.
+[Jessica (Chih-Chan) Lan]{.hero-name style="display:block;font-family:Montserrat,sans-serif;font-weight:800;font-size:3rem;line-height:1.1;color:#1f4d40;margin-bottom:1rem"}
 
-I'm open to healthcare data analyst, clinical data and RWE roles in Los Angeles and the West Coast.
+[I turn messy healthcare data into evidence and tools people use: real-world evidence study programs, clinical data review apps, and dashboards for hospital operations.]{.hero-lead style="display:block"}
 
-## At a glance
+::: {.hero-buttons}
+[View projects](projects.qmd){.btn .btn-primary} [Download resume](files/Jessica_Lan_Resume.pdf){.btn .btn-outline-primary}
+:::
 
-- **10+ RWE studies** across oncology indications, on Optum, Flatiron Health, ConcertAI, IQVIA PharMetrics Plus and Tempus data
-- **12 Phase II-III trials** of statistical programming; 50+ SDTM and ADaM datasets
-- **4 R Shiny clinical review apps** in production; automated tests raised from 0 to 631
-- **16 hours to 1 hour** of monthly OR reporting at LA General Medical Center
+::: {.hero-links}
+<a href="mailto:chihchan.lan@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a> <a href="https://www.linkedin.com/in/cclan/" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a> <a href="https://github.com/imlanlanoh" aria-label="GitHub"><i class="bi bi-github"></i></a>
+:::
+:::
 
-## Featured work
+::: {.hero-photo}
+![](images/profile.jpg){fig-alt="Photo of Jessica Lan"}
+:::
+:::
+:::
 
-- [**Clinical Data Apps and LLM Tools at DeltaMed**](projects/deltamed-clinical-apps.qmd): production Shiny review apps, a privacy-first LLM assistant for clinical study data, and the platform that deploys them.
-- [**Operating Room Block Time Dashboard**](projects/or-block-time.qmd): measures how much of each surgical specialty's allocated OR time is used. Live demo on synthetic data.
-- [**Clinical Data Lineage Tool**](projects/clinical-data-lineage.qmd): traces dependencies from raw data to SDTM, ADaM and TLF outputs (Eli Lilly internship).
+::: {.column-screen .band}
+::: {.band-inner}
+[At a glance]{.section-title style="display:block;font-family:Montserrat,sans-serif;font-weight:700;color:#1f4d40"}
 
-[All projects →](projects.qmd)
+[Currently a **Statistical Analyst II at DeltaMed Solutions**, writing RWE study programs in R and SAS for a global pharma sponsor (oncology) and building R Shiny clinical review apps and LLM tools for clinical data.]{.section-sub style="display:block"}
+
+::: {.stats}
+::: {.stat}
+[10+]{.stat-num style="display:block"}
+[RWE studies]{.stat-label style="display:block"}
+[Oncology, on Optum, Flatiron Health, ConcertAI, IQVIA PharMetrics Plus and Tempus data]{.stat-sub style="display:block"}
+:::
+::: {.stat}
+[12]{.stat-num style="display:block"}
+[Phase II-III trials]{.stat-label style="display:block"}
+[Statistical programming; 50+ SDTM and ADaM datasets]{.stat-sub style="display:block"}
+:::
+::: {.stat}
+[4]{.stat-num style="display:block"}
+[Clinical review apps in production]{.stat-label style="display:block"}
+[R Shiny; automated tests raised from 0 to 631]{.stat-sub style="display:block"}
+:::
+::: {.stat}
+[16h → 1h]{.stat-num style="display:block"}
+[Monthly OR reporting]{.stat-label style="display:block"}
+[LA General Medical Center, Department of Surgery]{.stat-sub style="display:block"}
+:::
+:::
+:::
+:::
+
+::: {.column-screen .band .band-mint}
+::: {.band-inner}
+[Featured work]{.section-title style="display:block;font-family:Montserrat,sans-serif;font-weight:700;color:#1f4d40"}
+
+[Clinical data apps, hospital operations analytics and CDISC tooling. [All projects →](projects.qmd)]{.section-sub style="display:block"}
+
+::: {#featured}
+:::
+:::
+:::
+
+::: {.column-screen .band .band-dark}
+::: {.band-inner style="text-align:center"}
+[Open to healthcare data analyst, clinical data and RWE roles]{style="display:block;font-family:Montserrat,sans-serif;font-weight:700;font-size:1.6rem;margin-bottom:.6rem"}
+
+[Los Angeles and the West Coast.]{style="display:block;margin-bottom:1.4rem;opacity:.9"}
+
+[Email me](mailto:chihchan.lan@gmail.com){.btn .btn-light} [Resume (PDF)](files/Jessica_Lan_Resume.pdf){.btn .btn-outline-light}
+:::
+:::

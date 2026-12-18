@@ -6,8 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Healthcare data analyst: real-world evidence, clinical data and hospital operations analytics.">
 
-<title>Jessica (Chih-Chan) Lan – Jessica Lan</title>
+<title>Jessica (Chih-Chan) Lan · Healthcare data analyst – Jessica Lan</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -31,14 +32,17 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
 <link href="./images/favicon.svg" rel="icon" type="image/svg+xml">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-2f5df379a58b258e96c21c0638c20c03.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-e907d4493b94cdd9efb980157466bada.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-a2b307d7bd06766a335b03b527c06164.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -66,24 +70,82 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
 
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-featured .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-image','listing-title','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-featured'] = new List('listing-featured', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  </script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="styles.css">
-<meta property="og:title" content="Jessica (Chih-Chan) Lan – Jessica Lan">
-<meta property="og:description" content="Healthcare data analyst · real-world evidence · clinical data · hospital operations">
+<meta property="og:title" content="Jessica (Chih-Chan) Lan · Healthcare data analyst">
+<meta property="og:description" content="Healthcare data analyst: real-world evidence, clinical data and hospital operations analytics.">
 <meta property="og:image" content="https://imlanlanoh.github.io/images/og-card.png">
 <meta property="og:site_name" content="Jessica Lan">
 <meta property="og:image:height" content="630">
 <meta property="og:image:width" content="1200">
-<meta name="twitter:title" content="Jessica (Chih-Chan) Lan – Jessica Lan">
-<meta name="twitter:description" content="Healthcare data analyst · real-world evidence · clinical data · hospital operations">
+<meta name="twitter:title" content="Jessica (Chih-Chan) Lan · Healthcare data analyst">
+<meta name="twitter:description" content="Healthcare data analyst: real-world evidence, clinical data and hospital operations analytics.">
 <meta name="twitter:image" content="https://imlanlanoh.github.io/images/og-card.png">
 <meta name="twitter:image-height" content="630">
 <meta name="twitter:image-width" content="1200">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
-<body class="nav-fixed fullcontent">
+<body class="nav-fixed">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -141,69 +203,130 @@ ul.task-list li input[type="checkbox"] {
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     
 <!-- main -->
-<div class="quarto-about-trestles">
-  <div class="about-entity">
-    <img src="images/profile.jpg" class="about-image
-  round " style="height: 14em; width: 14em;">
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">Jessica (Chih-Chan) Lan</h1>
-<p class="subtitle lead">Healthcare data analyst · real-world evidence · clinical data · hospital operations</p>
-</div>
-<div class="quarto-title-meta">
-  </div>
-</header>
-    <div class="about-links">
-  <a href="/files/Jessica_Lan_Resume.pdf" class="about-link" rel="" target="">
-    <i class="bi bi-file-earmark-pdf"></i>
-     <span class="about-link-text">Resume (PDF)</span>
-  </a>
-  <a href="mailto:chihchan.lan@gmail.com" class="about-link" rel="" target="">
-    <i class="bi bi-envelope"></i>
-     <span class="about-link-text">Email</span>
-  </a>
-  <a href="https://www.linkedin.com/in/cclan/" class="about-link" rel="" target="">
-    <i class="bi bi-linkedin"></i>
-     <span class="about-link-text">LinkedIn</span>
-  </a>
-  <a href="https://github.com/imlanlanoh" class="about-link" rel="" target="">
-    <i class="bi bi-github"></i>
-     <span class="about-link-text">GitHub</span>
-  </a>
-</div>
-  </div>
-  <div class="about-contents"><main class="content" id="quarto-document-content">
-<p>I turn messy healthcare data into evidence and tools people use: real-world evidence study programs, clinical data review apps, and dashboards for hospital operations.</p>
-<p>I’m a <strong>Statistical Analyst II at DeltaMed Solutions</strong>. I write RWE study programs in R and SAS for a global pharma sponsor (oncology), and I build R Shiny clinical review apps and LLM tools for clinical data. Before that I did statistical programming for Phase II-III trials, worked on clinical data lineage at <strong>Eli Lilly</strong>, and ran operations analytics projects with <strong>LA General Medical Center</strong> and <strong>St.&nbsp;Mary Medical Center</strong>.</p>
-<p>I’m open to healthcare data analyst, clinical data and RWE roles in Los Angeles and the West Coast.</p>
-<section id="at-a-glance" class="level2">
-<h2 data-anchor-id="at-a-glance">At a glance</h2>
-<ul>
-<li><strong>10+ RWE studies</strong> across oncology indications, on Optum, Flatiron Health, ConcertAI, IQVIA PharMetrics Plus and Tempus data</li>
-<li><strong>12 Phase II-III trials</strong> of statistical programming; 50+ SDTM and ADaM datasets</li>
-<li><strong>4 R Shiny clinical review apps</strong> in production; automated tests raised from 0 to 631</li>
-<li><strong>16 hours to 1 hour</strong> of monthly OR reporting at LA General Medical Center</li>
-</ul>
-</section>
-<section id="featured-work" class="level2">
-<h2 data-anchor-id="featured-work">Featured work</h2>
-<ul>
-<li><a href="./projects/deltamed-clinical-apps.html"><strong>Clinical Data Apps and LLM Tools at DeltaMed</strong></a>: production Shiny review apps, a privacy-first LLM assistant for clinical study data, and the platform that deploys them.</li>
-<li><a href="./projects/or-block-time.html"><strong>Operating Room Block Time Dashboard</strong></a>: measures how much of each surgical specialty’s allocated OR time is used. Live demo on synthetic data.</li>
-<li><a href="./projects/clinical-data-lineage.html"><strong>Clinical Data Lineage Tool</strong></a>: traces dependencies from raw data to SDTM, ADaM and TLF outputs (Eli Lilly internship).</li>
-</ul>
-<p><a href="./projects.html">All projects →</a></p>
+<main class="content page-columns page-full column-body" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
 
 
-</section>
-</main></div>
+
+
+<div class="column-screen hero">
+<div class="hero-inner">
+<div class="hero-text">
+<p><span class="hero-eyebrow">Healthcare data analyst</span></p>
+<p><span class="hero-name" style="display:block;font-family:Montserrat,sans-serif;font-weight:800;font-size:3rem;line-height:1.1;color:#1f4d40;margin-bottom:1rem">Jessica (Chih-Chan) Lan</span></p>
+<p><span class="hero-lead" style="display:block">I turn messy healthcare data into evidence and tools people use: real-world evidence study programs, clinical data review apps, and dashboards for hospital operations.</span></p>
+<div class="hero-buttons">
+<p><a href="./projects.html" class="btn btn-primary">View projects</a> <a href="files/Jessica_Lan_Resume.pdf" class="btn btn-outline-primary">Download resume</a></p>
 </div>
- <!-- /main -->
+<div class="hero-links">
+<p><a href="mailto:chihchan.lan@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a> <a href="https://www.linkedin.com/in/cclan/" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a> <a href="https://github.com/imlanlanoh" aria-label="GitHub"><i class="bi bi-github"></i></a></p>
+</div>
+</div>
+<div class="hero-photo">
+<p><img src="images/profile.jpg" class="img-fluid" alt="Photo of Jessica Lan"></p>
+</div>
+</div>
+</div>
+<div class="column-screen band">
+<div class="band-inner">
+<p><span class="section-title" style="display:block;font-family:Montserrat,sans-serif;font-weight:700;color:#1f4d40">At a glance</span></p>
+<p><span class="section-sub" style="display:block">Currently a <strong>Statistical Analyst II at DeltaMed Solutions</strong>, writing RWE study programs in R and SAS for a global pharma sponsor (oncology) and building R Shiny clinical review apps and LLM tools for clinical data.</span></p>
+<div class="stats">
+<div class="stat">
+<p><span class="stat-num" style="display:block">10+</span> <span class="stat-label" style="display:block">RWE studies</span> <span class="stat-sub" style="display:block">Oncology, on Optum, Flatiron Health, ConcertAI, IQVIA PharMetrics Plus and Tempus data</span></p>
+</div>
+<div class="stat">
+<p><span class="stat-num" style="display:block">12</span> <span class="stat-label" style="display:block">Phase II-III trials</span> <span class="stat-sub" style="display:block">Statistical programming; 50+ SDTM and ADaM datasets</span></p>
+</div>
+<div class="stat">
+<p><span class="stat-num" style="display:block">4</span> <span class="stat-label" style="display:block">Clinical review apps in production</span> <span class="stat-sub" style="display:block">R Shiny; automated tests raised from 0 to 631</span></p>
+</div>
+<div class="stat">
+<p><span class="stat-num" style="display:block">16h → 1h</span> <span class="stat-label" style="display:block">Monthly OR reporting</span> <span class="stat-sub" style="display:block">LA General Medical Center, Department of Surgery</span></p>
+</div>
+</div>
+</div>
+</div>
+<div class="column-screen band band-mint">
+<div class="band-inner">
+<p><span class="section-title" style="display:block;font-family:Montserrat,sans-serif;font-weight:700;color:#1f4d40">Featured work</span></p>
+<p><span class="section-sub" style="display:block">Clinical data apps, hospital operations analytics and CDISC tooling. <a href="./projects.html">All projects →</a></span></p>
+<div id="listing-featured" class="quarto-listing quarto-listing-container-grid">
+<div class="list grid quarto-listing-cols-3">
+<div class="g-col-1" data-index="0" data-categories="Q2xpbmljYWwlMjBkYXRhJTJDUiUyMFNoaW55JTJDTExNJTJDUldF" data-listing-date-sort="1796083200000" data-listing-file-modified-sort="1797629104412" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="370">
+<a href="./projects/deltamed-clinical-apps.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./images/thumb-deltamed.svg" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Clinical Data Apps and LLM Tools
+</h5>
+<div class="card-text listing-description">
+Production R Shiny review apps, a privacy-first LLM assistant for clinical study data, and the platform that deploys them.
+</div>
+</div>
+</div>
+</a>
+</div>
+<div class="g-col-1" data-index="1" data-categories="SG9zcGl0YWwlMjBvcGVyYXRpb25zJTJDUHl0aG9uJTJDRGFzaA==" data-listing-date-sort="1733011200000" data-listing-file-modified-sort="1797629131367" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="310">
+<a href="./projects/or-block-time.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./images/thumb-or-block-time.jpg" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Operating Room Block Time Dashboard
+</h5>
+<div class="card-text listing-description">
+How much of each surgical specialty’s allocated OR time is actually used, and where turnover eats into it.
+</div>
+</div>
+</div>
+</a>
+</div>
+<div class="g-col-1" data-index="2" data-categories="Q2xpbmljYWwlMjBkYXRhJTJDQ0RJU0MlMkNQeXRob24lMkNBSQ==" data-listing-date-sort="1754006400000" data-listing-file-modified-sort="1797629131364" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="215">
+<a href="./projects/clinical-data-lineage.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./images/thumb-lineage.svg" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Clinical Data Lineage Tool
+</h5>
+<div class="card-text listing-description">
+Traces dataset and variable dependencies from raw data to SDTM, ADaM and TLF outputs across SAS and R code.
+</div>
+</div>
+</div>
+</a>
+</div>
+</div>
+<div class="listing-no-matching d-none">
+No matching items
+</div>
+</div>
+</div>
+</div>
+<div class="column-screen band band-dark">
+<div class="band-inner" style="text-align:center">
+<p><span style="display:block;font-family:Montserrat,sans-serif;font-weight:700;font-size:1.6rem;margin-bottom:.6rem">Open to healthcare data analyst, clinical data and RWE roles</span></p>
+<p><span style="display:block;margin-bottom:1.4rem;opacity:.9">Los Angeles and the West Coast.</span></p>
+<p><a href="mailto:chihchan.lan@gmail.com" class="btn btn-light">Email me</a> <a href="files/Jessica_Lan_Resume.pdf" class="btn btn-outline-light">Resume (PDF)</a></p>
+</div>
+</div>
+
+
+
+
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
   const toggleBodyColorMode = (bsSheetEl) => {
@@ -224,6 +347,13 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     

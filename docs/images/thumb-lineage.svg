@@ -12,5 +12,4 @@
 <rect x="700" y="160" width="110" height="60" rx="12" fill="#fff" stroke="#5fb398" stroke-width="3"/><text x="755" y="198" fill="#3d8b74">TLF</text>
 <rect x="700" y="280" width="110" height="60" rx="12" fill="#fff" stroke="#5fb398" stroke-width="3"/><text x="755" y="318" fill="#3d8b74">TLF</text>
 <rect x="700" y="400" width="110" height="60" rx="12" fill="#fff" stroke="#5fb398" stroke-width="3"/><text x="755" y="438" fill="#3d8b74">TLF</text>
-<text x="450" y="530" fill="#3d8b74" font-size="34">Data lineage, raw to TLF</text>
 </g></svg>
