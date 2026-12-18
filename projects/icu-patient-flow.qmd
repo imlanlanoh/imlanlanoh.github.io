@@ -2,6 +2,7 @@
 title: "ICU Patient Flow Analysis"
 description: "Quantifying ICU boarding delays and census patterns to support capacity and staffing decisions."
 date: 2025-05-01
+image: ../images/thumb-icu.svg
 categories: [Hospital operations, R, Tableau]
 ---
 

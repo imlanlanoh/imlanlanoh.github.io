@@ -2,26 +2,30 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://imlanlanoh.github.io/index.html</loc>
-    <lastmod>2026-12-14T03:17:49.030Z</lastmod>
+    <lastmod>2026-12-18T21:44:52.144Z</lastmod>
   </url>
   <url>
     <loc>https://imlanlanoh.github.io/projects.html</loc>
-    <lastmod>2026-12-14T03:18:38.996Z</lastmod>
-  </url>
-  <url>
-    <loc>https://imlanlanoh.github.io/projects/or-block-time.html</loc>
-    <lastmod>2026-12-18T21:11:44.773Z</lastmod>
-  </url>
-  <url>
-    <loc>https://imlanlanoh.github.io/projects/icu-patient-flow.html</loc>
-    <lastmod>2026-12-14T03:18:24.899Z</lastmod>
+    <lastmod>2026-12-18T21:26:05.318Z</lastmod>
   </url>
   <url>
     <loc>https://imlanlanoh.github.io/projects/clinical-data-lineage.html</loc>
-    <lastmod>2026-12-14T06:38:28.655Z</lastmod>
+    <lastmod>2026-12-18T21:25:31.364Z</lastmod>
+  </url>
+  <url>
+    <loc>https://imlanlanoh.github.io/projects/icu-patient-flow.html</loc>
+    <lastmod>2026-12-18T21:25:31.366Z</lastmod>
+  </url>
+  <url>
+    <loc>https://imlanlanoh.github.io/projects/or-block-time.html</loc>
+    <lastmod>2026-12-18T21:25:31.367Z</lastmod>
+  </url>
+  <url>
+    <loc>https://imlanlanoh.github.io/projects/deltamed-clinical-apps.html</loc>
+    <lastmod>2026-12-18T21:25:04.412Z</lastmod>
   </url>
   <url>
     <loc>https://imlanlanoh.github.io/about.html</loc>
-    <lastmod>2026-12-14T06:38:28.661Z</lastmod>
+    <lastmod>2026-12-18T21:44:32.888Z</lastmod>
   </url>
 </urlset>

@@ -1,11 +1,17 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - files/
 
 website:
   title: "Jessica Lan"
-  description: "Healthcare data analyst: clinical data, real-world evidence and hospital operations analytics."
+  description: "Healthcare data analyst: real-world evidence, clinical data and hospital operations analytics."
   site-url: https://imlanlanoh.github.io
+  favicon: images/favicon.svg
+  image: images/og-card.png
+  open-graph: true
+  twitter-card: true
   navbar:
     left:
       - href: index.qmd
@@ -14,7 +20,12 @@ website:
         text: Projects
       - href: about.qmd
         text: About
+      - href: files/Jessica_Lan_Resume.pdf
+        text: Resume
     right:
+      - href: mailto:chihchan.lan@gmail.com
+        icon: envelope
+        aria-label: Email
       - href: https://github.com/imlanlanoh
         icon: github
         aria-label: GitHub
@@ -26,6 +37,7 @@ website:
 
 format:
   html:
-    theme: cosmo
+    theme: [minty, custom.scss]
     css: styles.css
     toc: true
+    include-in-header: analytics.html

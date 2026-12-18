@@ -2,29 +2,65 @@
 title: "About"
 ---
 
+[Download my resume (PDF)](files/Jessica_Lan_Resume.pdf){.btn .btn-primary} [Email me](mailto:chihchan.lan@gmail.com){.btn .btn-outline-primary}
+
 ## Experience
 
-**Statistical Analyst II**, DeltaMed Solutions · Jun 2026 to present
-Real-world evidence study programming in R and SAS (oncology); R Shiny clinical review apps; LLM tooling for clinical data; deployment platform for clinical apps.
+::: {.timeline}
 
-**Clinical Data Intern**, Eli Lilly and Company · May to Aug 2025
-Automated data lineage tracing between study specifications and SAS/R code.
+### Statistical Analyst II, DeltaMed Solutions
+*Remote (Los Angeles) · Jun 2026 to present*
 
-**Operations analytics projects** (USC), St. Mary Medical Center and LA General Medical Center · Sep 2024 to May 2025
+- Contributed to 10+ real-world evidence studies for a global pharma sponsor across oncology indications, writing study programs in R and SAS on Optum, Flatiron Health, ConcertAI, IQVIA PharMetrics Plus (Google BigQuery) and Tempus data.
+- Built an LLM assistant that answers clinical-study questions on raw EDC data, with a privacy guard that keeps results local (0 subject IDs exposed in 310 beta requests).
+- Delivered 4 R Shiny clinical review apps in production for a biotech sponsor; built and own the deployment platform (Docker, ShinyProxy) for about 8 apps.
+- Raised automated tests from 0 to 631 across 3 apps, added CI, and introduced AI development guardrails for GxP work.
 
-**Statistical Analyst**, Brightech International; Everest Clinical Research (Taipei) · Nov 2022 to Jan 2024
-Statistical programming for 12 Phase II-III trials; SDTM/ADaM datasets and TLFs in SAS and R; Spotfire safety and recruitment dashboards.
+[More on this work →](projects/deltamed-clinical-apps.qmd)
+
+### Clinical Data Intern, Eli Lilly and Company
+*Indianapolis, IN · May to Aug 2025*
+
+- Built a Python Dash tool that traces data lineage between study specifications and SAS/R code, saving about 0.3 FTE per statistical lead per year of manual QC.
+- Validated 300+ variable and 50+ dataset dependencies by combining static code parsing with AI-assisted inference.
+
+### Operations analytics projects (USC)
+*St. Mary Medical Center and LA General Medical Center · Sep 2024 to May 2025*
+
+- ICU patient flow: quantified boarding delays from 7 months of transfer data; Tableau dashboard saved 2 weeks of manual reporting.
+- OR block time: cut monthly reporting from 16 hours to 1 hour with Excel VBA and a Python Dash app; led a team of 4 as project manager.
+
+### Statistical Analyst, Brightech International; Everest Clinical Research
+*Taipei, Taiwan · Nov 2022 to Jan 2024*
+
+- Statistical programming and analyses for 12 Phase II-III clinical trials supporting regulatory submissions for 2 major pharmaceutical clients.
+- Developed and validated 50+ SDTM and ADaM datasets and TLFs in SAS and R; built 10+ Spotfire dashboards for safety and recruitment monitoring.
+
+:::
 
 ## Education
 
-- **University of Southern California**, M.S. Health Systems Management Engineering, 2024 to 2026
-- **National Taiwan University**, M.S. Epidemiology and Preventive Medicine, 2020 to 2022
-- **Taipei Medical University**, B.S. Public Health, 2015 to 2019
+- **University of Southern California**, M.S. Health Systems Management Engineering (GPA 4.00/4.00), 2024 to 2026
+- **National Taiwan University**, M.S. Epidemiology and Preventive Medicine (GPA 3.97/4.00), 2020 to 2022
+- **Taipei Medical University**, B.S. Public Health (GPA 3.94/4.00), 2015 to 2019
 
-## Talks about my work
+## Publications & Presentations
 
-- "The Dependency Whisperer: AI That Sees What You Might Miss", presented by Lilly colleagues at MWSUG 2025 and R/Pharma 2025, featuring my lineage tool; credited on the slides ([recording](https://youtu.be/wCmDt0FLTR8))
+- First author, 2 PharmaSUG 2027 submissions
+- In preparation: a JMIR Medical Informatics paper on encoding GxP requirements as coding-agent skills
+- My clinical data lineage tool was featured in *"The Dependency Whisperer: AI That Sees What You Might Miss"*, presented by Lilly colleagues at MWSUG 2025 and R/Pharma 2025 ([recording](https://youtu.be/wCmDt0FLTR8))
 
-## Tools
+## Certifications
 
-R (Shiny, testthat, ggplot2), SAS (Base and Advanced certified), SQL / BigQuery / DuckDB, Python (pandas, Plotly Dash, NetworkX), Excel VBA, Tableau, Power BI, Spotfire, Docker, GitHub Actions, CDISC (SDTM, ADaM).
+- SAS Base Programmer
+- SAS Advanced Programmer
+
+## Skills
+
+- **Programming:** R, SAS, SQL (Google BigQuery, DuckDB), Python, Excel VBA
+- **R and apps:** Shiny (bslib, Rhino, DT, plotly), testthat, renv, plumber, Docker, ShinyProxy, GitHub Actions
+- **Python:** pandas, NumPy, scikit-learn, Plotly Dash, NetworkX
+- **Methods:** regression modeling, longitudinal data analysis, causal inference, process improvement (Lean/Six Sigma)
+- **Clinical and real-world data:** CDISC (SDTM, ADaM), Medidata Rave, IRT, central lab; Optum, Flatiron Health, ConcertAI, IQVIA PharMetrics Plus, Tempus
+- **BI and visualization:** Tableau, Power BI, Spotfire, ggplot2
+- **AI:** LLM APIs, Claude Code
