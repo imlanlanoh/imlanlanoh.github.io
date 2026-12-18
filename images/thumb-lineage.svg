@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
-<rect width="900" height="600" fill="#eef3fb"/>
-<g stroke="#9fb4d4" stroke-width="4" fill="none">
+<rect width="900" height="600" fill="#eef8f4"/>
+<g stroke="#a9d6c6" stroke-width="4" fill="none">
 <path d="M190 170 C 300 170, 300 250, 410 250"/><path d="M190 330 C 300 330, 300 250, 410 250"/><path d="M190 330 C 300 330, 300 410, 410 410"/>
 <path d="M490 250 C 600 250, 600 190, 710 190"/><path d="M490 250 C 600 250, 600 310, 710 310"/><path d="M490 410 C 600 410, 600 310, 710 310"/><path d="M490 410 C 600 410, 600 430, 710 430"/>
 </g>
 <g font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">
-<rect x="90" y="140" width="110" height="60" rx="12" fill="#1f4e8c"/><text x="145" y="178" fill="#fff">RAW</text>
-<rect x="90" y="300" width="110" height="60" rx="12" fill="#1f4e8c"/><text x="145" y="338" fill="#fff">RAW</text>
-<rect x="395" y="220" width="110" height="60" rx="12" fill="#2a7de1"/><text x="450" y="258" fill="#fff">SDTM</text>
-<rect x="395" y="380" width="110" height="60" rx="12" fill="#2a7de1"/><text x="450" y="418" fill="#fff">ADaM</text>
-<rect x="700" y="160" width="110" height="60" rx="12" fill="#fff" stroke="#2a7de1" stroke-width="3"/><text x="755" y="198" fill="#1f4e8c">TLF</text>
-<rect x="700" y="280" width="110" height="60" rx="12" fill="#fff" stroke="#2a7de1" stroke-width="3"/><text x="755" y="318" fill="#1f4e8c">TLF</text>
-<rect x="700" y="400" width="110" height="60" rx="12" fill="#fff" stroke="#2a7de1" stroke-width="3"/><text x="755" y="438" fill="#1f4e8c">TLF</text>
-<text x="450" y="530" fill="#1f4e8c" font-size="34">Data lineage, raw to TLF</text>
+<rect x="90" y="140" width="110" height="60" rx="12" fill="#3d8b74"/><text x="145" y="178" fill="#fff">RAW</text>
+<rect x="90" y="300" width="110" height="60" rx="12" fill="#3d8b74"/><text x="145" y="338" fill="#fff">RAW</text>
+<rect x="395" y="220" width="110" height="60" rx="12" fill="#5fb398"/><text x="450" y="258" fill="#fff">SDTM</text>
+<rect x="395" y="380" width="110" height="60" rx="12" fill="#5fb398"/><text x="450" y="418" fill="#fff">ADaM</text>
+<rect x="700" y="160" width="110" height="60" rx="12" fill="#fff" stroke="#5fb398" stroke-width="3"/><text x="755" y="198" fill="#3d8b74">TLF</text>
+<rect x="700" y="280" width="110" height="60" rx="12" fill="#fff" stroke="#5fb398" stroke-width="3"/><text x="755" y="318" fill="#3d8b74">TLF</text>
+<rect x="700" y="400" width="110" height="60" rx="12" fill="#fff" stroke="#5fb398" stroke-width="3"/><text x="755" y="438" fill="#3d8b74">TLF</text>
+<text x="450" y="530" fill="#3d8b74" font-size="34">Data lineage, raw to TLF</text>
 </g></svg>
