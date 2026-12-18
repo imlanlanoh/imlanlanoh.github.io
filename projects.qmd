@@ -4,10 +4,10 @@ listing:
   contents: projects
   type: grid
   sort: "date desc"
-  fields: [title, description, categories]
+  fields: [image, title, description, categories]
   categories: true
 page-layout: full
 toc: false
 ---
 
-Each project page follows the same outline: the problem, the data, the method, the result, and the tools.
+Most project pages follow the same outline: the problem, the data, the method, the result, and the tools.

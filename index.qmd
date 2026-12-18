@@ -1,30 +1,47 @@
 ---
 title: "Jessica (Chih-Chan) Lan"
-subtitle: "Healthcare data analyst · clinical data · real-world evidence · hospital operations"
+subtitle: "Healthcare data analyst · real-world evidence · clinical data · hospital operations"
 image: images/profile.jpg
 about:
   template: trestles
   image-width: 14em
   links:
-    - icon: github
-      text: GitHub
-      href: https://github.com/imlanlanoh
+    - icon: file-earmark-pdf
+      text: Resume (PDF)
+      href: files/Jessica_Lan_Resume.pdf
+    - icon: envelope
+      text: Email
+      href: mailto:chihchan.lan@gmail.com
     - icon: linkedin
       text: LinkedIn
       href: https://www.linkedin.com/in/cclan/
+    - icon: github
+      text: GitHub
+      href: https://github.com/imlanlanoh
 toc: false
+open-graph:
+  image: images/og-card.png
+twitter-card:
+  image: images/og-card.png
 ---
 
-I turn messy healthcare data into tools people use: clinical review apps, real-world evidence programs, and dashboards for hospital operations.
+I turn messy healthcare data into evidence and tools people use: real-world evidence study programs, clinical data review apps, and dashboards for hospital operations.
 
-I'm a **Statistical Analyst II at DeltaMed Solutions**, where I write real-world evidence study programs in R and SAS and build R Shiny clinical review apps and LLM tools for clinical data. Before that I worked on clinical data lineage at **Eli Lilly** and on operations analytics projects with **LA General Medical Center** and **St. Mary Medical Center**.
+I'm a **Statistical Analyst II at DeltaMed Solutions**. I write RWE study programs in R and SAS for a global pharma sponsor (oncology), and I build R Shiny clinical review apps and LLM tools for clinical data. Before that I did statistical programming for Phase II-III trials, worked on clinical data lineage at **Eli Lilly**, and ran operations analytics projects with **LA General Medical Center** and **St. Mary Medical Center**.
 
 I'm open to healthcare data analyst, clinical data and RWE roles in Los Angeles and the West Coast.
 
-## Featured projects
+## At a glance
 
-- [**Operating Room Block Time Dashboard**](projects/or-block-time.qmd): measures how much of each surgical specialty's allocated OR time is used.
+- **10+ RWE studies** across oncology indications, on Optum, Flatiron Health, ConcertAI, IQVIA PharMetrics Plus and Tempus data
+- **12 Phase II-III trials** of statistical programming; 50+ SDTM and ADaM datasets
+- **4 R Shiny clinical review apps** in production; automated tests raised from 0 to 631
+- **16 hours to 1 hour** of monthly OR reporting at LA General Medical Center
+
+## Featured work
+
+- [**Clinical Data Apps and LLM Tools at DeltaMed**](projects/deltamed-clinical-apps.qmd): production Shiny review apps, a privacy-first LLM assistant for clinical study data, and the platform that deploys them.
+- [**Operating Room Block Time Dashboard**](projects/or-block-time.qmd): measures how much of each surgical specialty's allocated OR time is used. Live demo on synthetic data.
 - [**Clinical Data Lineage Tool**](projects/clinical-data-lineage.qmd): traces dependencies from raw data to SDTM, ADaM and TLF outputs (Eli Lilly internship).
-- [**ICU Patient Flow Analysis**](projects/icu-patient-flow.qmd): quantifies ICU boarding delays and capacity patterns.
 
 [All projects →](projects.qmd)

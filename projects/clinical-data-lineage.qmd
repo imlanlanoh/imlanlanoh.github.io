@@ -2,6 +2,7 @@
 title: "Clinical Data Lineage Tool"
 description: "Traces dataset and variable dependencies from raw data to SDTM, ADaM and TLF outputs across SAS and R code."
 date: 2025-08-01
+image: ../images/thumb-lineage.svg
 categories: [Clinical data, CDISC, Python, AI]
 ---
 

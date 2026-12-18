@@ -2,6 +2,7 @@
 title: "Operating Room Block Time Dashboard"
 description: "How much of each surgical specialty's allocated OR time is actually used, and where turnover eats into it."
 date: 2024-12-01
+image: ../images/thumb-or-block-time.jpg
 categories: [Hospital operations, Python, Dash]
 ---
 

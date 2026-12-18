@@ -1,0 +1,46 @@
+---
+title: "Clinical Data Apps and LLM Tools"
+description: "Production R Shiny review apps, a privacy-first LLM assistant for clinical study data, and the platform that deploys them."
+date: 2026-12-01
+image: ../images/thumb-deltamed.svg
+categories: [Clinical data, R Shiny, LLM, RWE]
+---
+
+*Statistical Analyst II, DeltaMed Solutions · Jun 2026 to present*
+
+::: {.callout-note}
+This is company work for clients, so this page describes the problems, methods and results only. There is no code, demo or client name here.
+:::
+
+## Real-world evidence programming
+
+- Contributed to **10+ RWE studies** for a global pharma sponsor across oncology indications (ovarian cancer, breast cancer, NSCLC and others), writing study programs in R and SAS.
+- Worked with Optum, Flatiron Health, ConcertAI, IQVIA PharMetrics Plus (queried in Google BigQuery) and Tempus data.
+
+## An LLM assistant for clinical study data
+
+**Problem.** Answer clinical-study questions on raw EDC data in plain language, without sending subject-level data to the model.
+
+**Method.** An R Shiny app (ellmer, Claude, DuckDB, plotly) with a privacy guard: the model writes the SQL, and the query results stay local. Later added a REST API (plumber) with bearer tokens and per-study blind and unblind keys, and embedded the assistant in a patient profile app.
+
+**Result.**
+
+- Passed **39/39 validation checks** and **13/13 questions against an answer key**, at about USD 2 per test run.
+- **0 subject IDs exposed** across 105 test requests, and 0 in 310 requests during the beta.
+- First commit to beta in **1 month** (162 commits). The beta round has logged 21 sessions, 137 answers and 18 feedback items since Oct 2026.
+
+## Clinical review apps in production
+
+- Delivered **4 R Shiny clinical review apps** for a biotech sponsor: patient profile, PK, thyroid and central lab.
+- Features include data cut-off comparison, a new-flag algorithm, protocol alerts, Medidata Rave and IRT integration, and a self-rebuilding cache covered by 13 staleness tests.
+- Built an admin dashboard (Next.js, Docker, ShinyProxy) and modernised an internal Shiny app (Rhino) and a market-intelligence dashboard.
+
+## Deployment platform and GxP guardrails
+
+- Built and own the **clinical-app deployment platform** (Docker, ShinyProxy, Active Directory group access), serving about 8 apps with automated Beta and Prod deployment.
+- Introduced AI development guardrails for GxP work: co-built Claude Code skills and plugins, a privacy hook (67 tests) and audit logging.
+- Raised automated tests **from 0 to 631** across 3 apps and added CI (GitHub Actions).
+
+## Tools
+
+R (Shiny, bslib, Rhino, DT, plotly, testthat, renv, plumber, ellmer), SAS, SQL (DuckDB, Google BigQuery), LLM APIs, Claude Code, Docker, ShinyProxy, GitHub Actions, Next.js, CDISC and EDC data (Medidata Rave, IRT, central lab).
