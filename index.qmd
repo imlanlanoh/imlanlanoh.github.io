@@ -5,6 +5,7 @@ image: images/profile.jpg
 about:
   template: trestles
   image-width: 14em
+  image-shape: round
   links:
     - icon: file-earmark-pdf
       text: Resume (PDF)
