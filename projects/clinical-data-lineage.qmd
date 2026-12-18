@@ -1,0 +1,39 @@
+---
+title: "Clinical Data Lineage Tool"
+description: "Traces dataset and variable dependencies from raw data to SDTM, ADaM and TLF outputs across SAS and R code."
+date: 2025-08-01
+categories: [Clinical data, CDISC, Python, AI]
+---
+
+*Clinical Data Intern, Eli Lilly and Company · May to Aug 2025*
+
+## Problem
+
+Statistical leads checked by hand which datasets and variables feed each output, reading study specifications against SAS macros, SAS programs and R scripts. That QC work was slow and easy to get wrong.
+
+## Data
+
+Study specifications and the programming code for a study's data flow: SAS DATA steps, PROC SQL, standard SAS macros, and R scripts, from raw data through SDTM and ADaM to tables, figures and listings (TLFs).
+
+## Method
+
+- Static code parsing: a custom ANTLR grammar for SAS DATA steps, PROC SQL and macro blocks, and Tree-sitter for R function calls and module definitions.
+- AI-assisted inference to resolve dependencies that static parsing alone could not.
+- A unified JSON lineage model, reviewed through interactive graphs of upstream and downstream links (NetworkX, Dash Cytoscape).
+
+## Result
+
+- Validated **300+ variable and 50+ dataset dependencies** across SAS macros, SAS code and R scripts.
+- Estimated to save **~0.3 FTE per statistical lead per year** of manual QC.
+
+## Talk
+
+Lilly colleagues presented this tool (I am credited on the slides) in *"The Dependency Whisperer: AI That Sees What You Might Miss"* at [MWSUG 2025 (paper AE-013)](https://mwsug.org/2025/papers#AE-013) and [R/Pharma 2025](https://rpharma-2025.sessionize.com/session/959117).
+
+{{< video https://www.youtube.com/watch?v=wCmDt0FLTR8 >}}
+
+## Tools
+
+Python (Dash, Dash Cytoscape, NetworkX), ANTLR, Tree-sitter, SAS, R, CDISC SDTM/ADaM.
+
+*Code is proprietary to the company and is not published.*

@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Projects – Website</title>
+<title>Projects – Jessica Lan</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -30,6 +30,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
@@ -38,7 +40,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-2f5df379a58b258e96c21c0638c20c03.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-6bd9cfa162949bde0a231f530c97869d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-98bc5e15ca00986a511e66da801f1277.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -66,7 +68,65 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
 
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description","listing-categories"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  </script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -79,7 +139,7 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">Website</span>
+    <span class="navbar-title">Jessica Lan</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -93,22 +153,22 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./about.html"> 
-<span class="menu-text">About</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link active" href="./projects.html" aria-current="page"> 
 <span class="menu-text">Projects</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./about.html"> 
+<span class="menu-text">About</span></a>
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/imlanlanoh"> <i class="bi bi-github" role="img">
+    <a class="nav-link" href="https://github.com/imlanlanoh"> <i class="bi bi-github" role="img" aria-label="GitHub">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
   <li class="nav-item compact">
-    <a class="nav-link" href="https://www.linkedin.com/in/cclan/"> <i class="bi bi-linkedin" role="img">
+    <a class="nav-link" href="https://www.linkedin.com/in/cclan/"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
@@ -120,22 +180,13 @@ ul.task-list li input[type="checkbox"] {
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#surgery-block-time-dashboard" id="toc-surgery-block-time-dashboard" class="nav-link active" data-scroll-target="#surgery-block-time-dashboard">Surgery Block Time Dashboard</a></li>
-  <li><a href="#clinical-data-lineage-parser" id="toc-clinical-data-lineage-parser" class="nav-link" data-scroll-target="#clinical-data-lineage-parser">Clinical Data Lineage Parser</a></li>
-  <li><a href="#icu-patient-flow-dashboard" id="toc-icu-patient-flow-dashboard" class="nav-link" data-scroll-target="#icu-patient-flow-dashboard">ICU Patient Flow Dashboard</a></li>
-  </ul>
-</nav>
-    </div>
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(3)</span></div><div class="category" data-category="QUk=">AI <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Q0RJU0M=">CDISC <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Q2xpbmljYWwlMjBkYXRh">Clinical data <span class="quarto-category-count">(1)</span></div><div class="category" data-category="RGFzaA==">Dash <span class="quarto-category-count">(1)</span></div><div class="category" data-category="SG9zcGl0YWwlMjBvcGVyYXRpb25z">Hospital operations <span class="quarto-category-count">(2)</span></div><div class="category" data-category="UHl0aG9u">Python <span class="quarto-category-count">(2)</span></div><div class="category" data-category="Ug==">R <span class="quarto-category-count">(1)</span></div><div class="category" data-category="VGFibGVhdQ==">Tableau <span class="quarto-category-count">(1)</span></div></div></div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content column-page-left" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -144,7 +195,7 @@ ul.task-list li input[type="checkbox"] {
 
 
 
-<div class="quarto-title-meta">
+<div class="quarto-title-meta column-page-left">
 
     
   
@@ -156,34 +207,96 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="surgery-block-time-dashboard" class="level2">
-<h2 class="anchored" data-anchor-id="surgery-block-time-dashboard">Surgery Block Time Dashboard</h2>
-<p><em>A data-driven analytics tool for understanding operating room utilization.</em></p>
-<p>I built an interactive dashboard using <strong>Python Dash</strong> to help LA General Medical Center analyze surgical operating room performance.<br>
-The dashboard processes multiple Excel inputs, calculates key operational metrics, and visualizes trends such as utilization rate, patient-in-room hours, and turnover efficiency.<br>
-It’s designed to reduce manual reporting and support data-informed decisions for hospital operations leadership.</p>
-<p><strong>Highlights</strong> - Built with <strong>Dash, Plotly, and Bootstrap Components</strong> - Automated multi-file upload and data processing workflow - Turnover time cleaning and specialty-level utilization metrics - Specialty comparison view with filters and month-over-month trends - Deployed on <strong>Render</strong> with <strong>Redis caching</strong> for performance - Collaborated directly with LA General’s surgery leadership team</p>
-</section>
-<section id="clinical-data-lineage-parser" class="level2">
-<h2 class="anchored" data-anchor-id="clinical-data-lineage-parser">Clinical Data Lineage Parser</h2>
-<p><em>A backend tool that traces clinical data dependencies from raw → SDTM → ADaM → TFL.</em></p>
-<p>This project automates lineage extraction across the full clinical data lifecycle.<br>
-Using <strong>ANTLR</strong>, <strong>Tree-sitter</strong>, and custom Python listeners, it parses SAS and R programs to detect dataset transformations, variable dependencies, merge logic, standard macro behavior, and TFL module input requirements.<br>
-The system outputs a unified JSON structure and generates interactive lineage graphs to support programming transparency and QA workflows.</p>
-<p><strong>Highlights</strong> - Supports <strong>traditional SAS</strong>, <strong>STAMP metadata macros</strong>, and <strong>TAFFY/SLD R scripts</strong> - Extracts dataset-level and variable-level dependencies - Custom <strong>ANTLR grammar</strong> for SAS DATA steps, PROC SQL, and macro blocks - Tree-sitter–based extraction for R function calls and module definitions - Visualization via <strong>NetworkX + Dash Cytoscape</strong> - Generalizable backend for clinical programming and statistical teams</p>
-</section>
-<section id="icu-patient-flow-dashboard" class="level2">
-<h2 class="anchored" data-anchor-id="icu-patient-flow-dashboard">ICU Patient Flow Dashboard</h2>
-<p><em>A dashboard to analyze ICU census, throughput, and patient flow patterns.</em></p>
-<p>This project analyzes ICU patient movement for St.&nbsp;Mary Medical Center, covering census levels, length of stay, admissions, and discharge timing across five modules.<br>
-The dashboard helps clinicians identify bottlenecks, peak hours, and flow patterns that influence operational capacity and staffing decisions.<br>
-The analysis supports discussions around future planning and ICU throughput improvement initiatives.</p>
-<p><strong>Highlights</strong> - Analyzed flow across 5 ICU modules (8 beds each) - Identified patient volume trends and high-congestion periods - Computed LOS, admission timing, and discharge distribution - Visualized hourly and daily census changes - Provided insight for capacity planning and throughput optimization</p>
+<p>Each project page follows the same outline: the problem, the data, the method, the result, and the tools.</p>
 
 
-</section>
 
-</main> <!-- /main -->
+
+<div class="quarto-listing quarto-listing-container-grid" id="listing-listing">
+<div class="list grid quarto-listing-cols-3">
+<div class="g-col-1" data-index="0" data-categories="Q2xpbmljYWwlMjBkYXRhJTJDQ0RJU0MlMkNQeXRob24lMkNBSQ==" data-listing-date-sort="1754006400000" data-listing-file-modified-sort="1797230308655" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="215">
+<a href="./projects/clinical-data-lineage.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Clinical Data Lineage Tool
+</h5>
+<div class="listing-categories">
+<div class="listing-category" onclick="window.quartoListingCategory('Q2xpbmljYWwlMjBkYXRh'); return false;">
+Clinical data
+</div>
+<div class="listing-category" onclick="window.quartoListingCategory('Q0RJU0M='); return false;">
+CDISC
+</div>
+<div class="listing-category" onclick="window.quartoListingCategory('UHl0aG9u'); return false;">
+Python
+</div>
+<div class="listing-category" onclick="window.quartoListingCategory('QUk='); return false;">
+AI
+</div>
+</div>
+<div class="card-text listing-description">
+Traces dataset and variable dependencies from raw data to SDTM, ADaM and TLF outputs across SAS and R code.
+</div>
+</div>
+</div>
+</a>
+</div>
+<div class="g-col-1" data-index="1" data-categories="SG9zcGl0YWwlMjBvcGVyYXRpb25zJTJDUiUyQ1RhYmxlYXU=" data-listing-date-sort="1746057600000" data-listing-file-modified-sort="1797218304899" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="129">
+<a href="./projects/icu-patient-flow.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+ICU Patient Flow Analysis
+</h5>
+<div class="listing-categories">
+<div class="listing-category" onclick="window.quartoListingCategory('SG9zcGl0YWwlMjBvcGVyYXRpb25z'); return false;">
+Hospital operations
+</div>
+<div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">
+R
+</div>
+<div class="listing-category" onclick="window.quartoListingCategory('VGFibGVhdQ=='); return false;">
+Tableau
+</div>
+</div>
+<div class="card-text listing-description">
+Quantifying ICU boarding delays and census patterns to support capacity and staffing decisions.
+</div>
+</div>
+</div>
+</a>
+</div>
+<div class="g-col-1" data-index="2" data-categories="SG9zcGl0YWwlMjBvcGVyYXRpb25zJTJDUHl0aG9uJTJDRGFzaA==" data-listing-date-sort="1733011200000" data-listing-file-modified-sort="1797218292611" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="253">
+<a href="./projects/or-block-time.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Operating Room Block Time Dashboard
+</h5>
+<div class="listing-categories">
+<div class="listing-category" onclick="window.quartoListingCategory('SG9zcGl0YWwlMjBvcGVyYXRpb25z'); return false;">
+Hospital operations
+</div>
+<div class="listing-category" onclick="window.quartoListingCategory('UHl0aG9u'); return false;">
+Python
+</div>
+<div class="listing-category" onclick="window.quartoListingCategory('RGFzaA=='); return false;">
+Dash
+</div>
+</div>
+<div class="card-text listing-description">
+How much of each surgical specialty’s allocated OR time is actually used, and where turnover eats into it.
+</div>
+</div>
+</div>
+</a>
+</div>
+</div>
+<div class="listing-no-matching d-none">
+No matching items
+</div>
+</div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
   const toggleBodyColorMode = (bsSheetEl) => {
@@ -274,7 +387,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
   }
     var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
     var mailtoRegex = new RegExp(/^mailto:/);
-      var filterRegex = new RegExp('/' + window.location.host + '/');
+      var filterRegex = new RegExp("https:\/\/imlanlanoh\.github\.io");
     var isInternal = (href) => {
         return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
     }
@@ -602,6 +715,19 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 });
 </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>© 2026 Jessica (Chih-Chan) Lan</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
 
 
 

@@ -1,0 +1,39 @@
+---
+title: "Operating Room Block Time Dashboard"
+description: "How much of each surgical specialty's allocated OR time is actually used, and where turnover eats into it."
+date: 2024-12-01
+categories: [Hospital operations, Python, Dash]
+---
+
+*USC capstone with the Department of Surgery, LA General Medical Center · Sep to Dec 2024 · team of 4, project manager*
+
+## Problem
+
+Surgical services are each given blocks of operating room time. Leadership reviewed block-time utilization monthly from several Excel exports, and preparing that report took about 16 hours of manual work each month.
+
+## Data
+
+Three monthly inputs: elective case records from the scheduling/EHR system (in-room times, turnover minutes, surgeon, procedure), a surgeon roster (department and division), and allocated block hours by service and weekday.
+
+::: {.callout-note}
+The public demo and the code repository use **synthetic data only**: surgeon names are placeholders and times are randomly generated. No hospital data is published.
+:::
+
+## Method
+
+1. Map every case to a specialty from the surgeon roster, falling back to a specialty dictionary; split robotic and lithotripsy cases into their own services.
+2. Used time = patient-in-room hours + turnover hours (turnovers of 100+ minutes treated as outliers).
+3. Utilization = used hours ÷ allocated block hours, by specialty, month and weekday.
+4. Automated the monthly processing with Excel VBA, then built a Python Dash app for upload, cleaning and interactive views (overview, specialty comparison, month-over-month trends).
+
+## Result
+
+- Monthly reporting time cut from **16 hours to 1 hour** (about 0.1 FTE for the Associate Chief of Surgery and assistant).
+- Surfaced block-time usage patterns across specialties to inform resource allocation.
+- Ran the team with weekly sprints and progress reviews with clinical stakeholders; delivered within the 4-month timeline.
+
+## Tools
+
+Python (pandas, Dash, Plotly, Dash Bootstrap Components, AG Grid), Excel VBA, Redis caching, Render.
+
+[Live demo (synthetic data)](https://blocktime-dashboard.onrender.com/upload_data){.btn .btn-primary}

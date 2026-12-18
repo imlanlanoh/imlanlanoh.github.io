@@ -3,28 +3,29 @@ project:
   output-dir: docs
 
 website:
-  title: "Website"
+  title: "Jessica Lan"
+  description: "Healthcare data analyst: clinical data, real-world evidence and hospital operations analytics."
+  site-url: https://imlanlanoh.github.io
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - href: about.qmd
-        text: About
       - href: projects.qmd
         text: Projects
-    right: 
+      - href: about.qmd
+        text: About
+    right:
       - href: https://github.com/imlanlanoh
         icon: github
+        aria-label: GitHub
       - href: https://www.linkedin.com/in/cclan/
         icon: linkedin
+        aria-label: LinkedIn
+  page-footer:
+    center: "© 2026 Jessica (Chih-Chan) Lan"
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
+    theme: cosmo
     css: styles.css
     toc: true
-
-
-
