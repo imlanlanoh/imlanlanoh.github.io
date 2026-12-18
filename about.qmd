@@ -60,7 +60,3 @@ title: "About"
 - **Clinical and real-world data:** CDISC (SDTM, ADaM), Medidata Rave, IRT, central lab; Optum, Flatiron Health, ConcertAI, IQVIA PharMetrics Plus, Tempus
 - **BI and visualization:** Tableau, Power BI, Spotfire, ggplot2
 - **AI:** LLM APIs, Claude Code
-
-## Outside work
-
-![](images/outside-work.jpg){width=320 fig-alt="Jessica by a mountain lake" style="border-radius: 12px;"}

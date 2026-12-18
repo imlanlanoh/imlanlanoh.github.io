@@ -250,12 +250,5 @@
     "title": "About",
     "section": "Skills",
     "text": "Skills\n\nProgramming: R, SAS, SQL (Google BigQuery, DuckDB), Python, Excel VBA\nR and apps: Shiny (bslib, Rhino, DT, plotly), testthat, renv, plumber, Docker, ShinyProxy, GitHub Actions\nPython: pandas, NumPy, scikit-learn, Plotly Dash, NetworkX\nMethods: regression modeling, longitudinal data analysis, causal inference, process improvement (Lean/Six Sigma)\nClinical and real-world data: CDISC (SDTM, ADaM), Medidata Rave, IRT, central lab; Optum, Flatiron Health, ConcertAI, IQVIA PharMetrics Plus, Tempus\nBI and visualization: Tableau, Power BI, Spotfire, ggplot2\nAI: LLM APIs, Claude Code"
-  },
-  {
-    "objectID": "about.html#outside-work",
-    "href": "about.html#outside-work",
-    "title": "About",
-    "section": "Outside work",
-    "text": "Outside work"
   }
 ]
