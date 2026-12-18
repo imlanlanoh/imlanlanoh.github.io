@@ -7,6 +7,12 @@ categories: [Hospital operations, Python, Dash]
 
 *USC capstone with the Department of Surgery, LA General Medical Center · Sep to Dec 2024 · team of 4, project manager*
 
+## Demo
+
+{{< video ../media/or-block-time-demo.mp4 title="OR Block Time Dashboard demo (synthetic data)" >}}
+
+*One-minute walkthrough on synthetic data: load demo data, process, then explore the utilization overview and a specialty drill-down.*
+
 ## Problem
 
 Surgical services are each given blocks of operating room time. Leadership reviewed block-time utilization monthly from several Excel exports, and preparing that report took about 16 hours of manual work each month.

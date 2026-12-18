@@ -28,6 +28,13 @@
     "text": "USC capstone with the Department of Surgery, LA General Medical Center · Sep to Dec 2024 · team of 4, project manager"
   },
   {
+    "objectID": "projects/or-block-time.html#demo",
+    "href": "projects/or-block-time.html#demo",
+    "title": "Operating Room Block Time Dashboard",
+    "section": "Demo",
+    "text": "Demo\n\nOne-minute walkthrough on synthetic data: load demo data, process, then explore the utilization overview and a specialty drill-down."
+  },
+  {
     "objectID": "projects/or-block-time.html#problem",
     "href": "projects/or-block-time.html#problem",
     "title": "Operating Room Block Time Dashboard",
