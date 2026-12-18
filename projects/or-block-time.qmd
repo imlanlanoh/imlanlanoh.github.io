@@ -11,7 +11,7 @@ categories: [Hospital operations, Python, Dash]
 
 {{< video ../media/or-block-time-demo.mp4 title="OR Block Time Dashboard demo (synthetic data)" >}}
 
-*One-minute walkthrough on synthetic data: load demo data, process, then explore the utilization overview and a specialty drill-down.*
+*One-minute walkthrough on synthetic data: load demo data, process, then explore the utilization overview and a specialty drill-down. [Try it yourself](https://or-block-time-demo.onrender.com).*
 
 ## Problem
 
@@ -42,4 +42,6 @@ The public demo and the code repository use **synthetic data only**: surgeon nam
 
 Python (pandas, Dash, Plotly, Dash Bootstrap Components, AG Grid), Excel VBA, Redis caching, Render.
 
-[Live demo (synthetic data)](https://blocktime-dashboard.onrender.com/upload_data){.btn .btn-primary}
+[Try the live demo (synthetic data)](https://or-block-time-demo.onrender.com){.btn .btn-primary}
+
+*Free hosting: the first load can take up to a minute while the app wakes up. Then go to Upload Data → Load demo data.*

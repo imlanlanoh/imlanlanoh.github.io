@@ -32,7 +32,7 @@
     "href": "projects/or-block-time.html#demo",
     "title": "Operating Room Block Time Dashboard",
     "section": "Demo",
-    "text": "Demo\n\nOne-minute walkthrough on synthetic data: load demo data, process, then explore the utilization overview and a specialty drill-down."
+    "text": "Demo\n\nOne-minute walkthrough on synthetic data: load demo data, process, then explore the utilization overview and a specialty drill-down. Try it yourself."
   },
   {
     "objectID": "projects/or-block-time.html#problem",
@@ -67,7 +67,7 @@
     "href": "projects/or-block-time.html#tools",
     "title": "Operating Room Block Time Dashboard",
     "section": "Tools",
-    "text": "Tools\nPython (pandas, Dash, Plotly, Dash Bootstrap Components, AG Grid), Excel VBA, Redis caching, Render.\nLive demo (synthetic data)"
+    "text": "Tools\nPython (pandas, Dash, Plotly, Dash Bootstrap Components, AG Grid), Excel VBA, Redis caching, Render.\nTry the live demo (synthetic data)\nFree hosting: the first load can take up to a minute while the app wakes up. Then go to Upload Data → Load demo data."
   },
   {
     "objectID": "projects/icu-patient-flow.html",
